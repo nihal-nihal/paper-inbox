@@ -1,23 +1,15 @@
 # Paper Inbox
 
-[Try it on your phone](https://nihal-nihal.github.io/paper-inbox/)
+I miss the small pause between opening an envelope and finding out what’s inside. Browse the stack, tap a letter to unfold it and tap again to tuck it away.
 
-A stack of paper letters with a thumb dial, illustrated stamps and folding stationery.
+![Preview](poster.jpg)
 
-**Gesture** — Scroll the envelopes, scrub the dial or tap to unfold. Use the circular arrow to reset.
+## Try it
 
-A standalone HTML Canvas study by Nihal Ghotale. Inspired by [David Theophine’s Playground](https://www.davidtheophine.com/playground/paper-inbox). Independent browser implementation, with no embedded reference footage or third-party runtime.
+Browse and open a letter
 
-## Run locally
+Run `python3 -m http.server 8000` in this directory and open [localhost:8000](http://localhost:8000/).
 
-Serve this folder with `python3 -m http.server 8080`, then visit http://localhost:8080.
-Use the HTTPS demo on mobile for device sensors where supported. Touch and mouse also work.
+[More experiments by Nihal Ghotale](https://nihal.digital/?view=playground)
 
-- `effect.js` contains the drawing and simulation.
-- `input.js` handles resizing, animation timing and input.
 
-All account details and prices are illustrative. No transactions or account access.
-
-## Preview
-
-[Watch the demo](./demo.mp4)
